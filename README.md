@@ -76,4 +76,4 @@ theo cấu hình mẫu. Vị trí cài world, model và lệnh chạy có trong
 | Nguyễn Đức Hải | 106230043 |
 | Đinh Tiến Trung | 106230031 |
 
-Giảng viên hướng dẫn là TS. Nguyễn Văn Hiếu.
+Giảng viên hướng dẫn: TS. Nguyễn Văn Hiếu.
